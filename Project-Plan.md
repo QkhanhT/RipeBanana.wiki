@@ -7,9 +7,9 @@ Siyuan (Tim) Chen<br /><br />
 Weston Lu
 
 ## Sprint Velocity: 
-1 hour meeting every Monday lab session
-Individual work 4 hours a week per member
-15 minute stand-ups on Wednesday and Friday night
+* 1 hour meeting every Monday lab session
+* Individual work 4 hours a week per member
+* 30 minute stand-ups on Wednesday and Friday night
 
 ## Collaboration Tools: 
 * Github for development
