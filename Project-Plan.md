@@ -1,9 +1,9 @@
 # Project Plan
 ## Members: 
-Gordon Ta<br />
-Omar Elsayed<br />
-Quockhanh Truong<br />
-Siyuan (Tim) Chen<br />
+Gordon Ta<br /><br />
+Omar Elsayed<br /><br />
+Quockhanh Truong<br /><br />
+Siyuan (Tim) Chen<br /><br />
 Weston Lu
 
 ## Sprint Velocity: 
