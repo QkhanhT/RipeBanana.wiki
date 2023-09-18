@@ -15,7 +15,7 @@ Individual work 4 hours a week per member
 * Github for development
 * Jira for issue management
 * Discord for communication
-* Figma for designing/sketching the UI
+* Figma for designing/sketching the UI: https://www.figma.com/file/3S9xKYrbO0qZWddYhDT2Hn/RipeBanana-UI-Design?type=design&node-id=0%3A1&mode=design&t=RRprBe5ABksFIR6p-1
 
 ## Implementation methodology:
 * Agile
